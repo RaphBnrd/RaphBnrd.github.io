@@ -1,0 +1,126 @@
+---
+layout: page
+title: Atelier loups
+permalink: /teaching/atelier-loups/
+---
+
+<div class="wolf-app" id="wolf-app">
+  <header class="wolf-header">
+    <div>
+      <p class="wolf-eyebrow">Mini-jeu de simulation</p>
+      <!-- <h1>Atelier loups</h1> -->
+      <p class="wolf-intro">Choisissez où placer vos 10 pièges caméra, puis découvrez vos observations.</p>
+    </div>
+    <div class="wolf-token-panel">
+      <label for="wolf-token">Token de votre groupe</label>
+      <div class="wolf-token-row">
+        <input id="wolf-token" type="text" autocomplete="off" spellcheck="false" aria-label="Token de partie">
+        <button class="wolf-button wolf-button-secondary" id="wolf-new-token" type="button">Nouveau</button>
+      </div>
+      <p class="wolf-help">Conservez ce token pour retrouver votre partie sur ce navigateur ou la reconstituer ailleurs.</p>
+    </div>
+  </header>
+
+  <section class="wolf-card">
+    <div class="wolf-day-heading">
+      <div>
+        <p class="wolf-eyebrow">Votre progression</p>
+        <h2 id="wolf-day-title">Jour 1</h2>
+      </div>
+      <span class="wolf-pill" id="wolf-progress">0 / 3 jours joués</span>
+    </div>
+
+    <div class="wolf-allocation">
+      <div class="wolf-zone">
+        <label for="wolf-queyras">Parc du Queyras</label>
+        <div class="wolf-number-row">
+          <button type="button" class="wolf-step" data-target="wolf-queyras" data-delta="-1" aria-label="Retirer une caméra du Queyras">−</button>
+          <input id="wolf-queyras" type="number" min="0" max="10" step="1" value="5">
+          <button type="button" class="wolf-step" data-target="wolf-queyras" data-delta="1" aria-label="Ajouter une caméra au Queyras">+</button>
+        </div>
+      </div>
+      <div class="wolf-allocation-separator">+</div>
+      <div class="wolf-zone">
+        <label for="wolf-ecrins">Parc des Écrins</label>
+        <div class="wolf-number-row">
+          <button type="button" class="wolf-step" data-target="wolf-ecrins" data-delta="-1" aria-label="Retirer une caméra dans les Écrins">−</button>
+          <input id="wolf-ecrins" type="number" min="0" max="10" step="1" value="5">
+          <button type="button" class="wolf-step" data-target="wolf-ecrins" data-delta="1" aria-label="Ajouter une caméra dans les Écrins">+</button>
+        </div>
+      </div>
+    </div>
+    <div class="wolf-total-line">
+      <span id="wolf-total">Total : 10 / 10 caméras</span>
+      <span id="wolf-validation" role="status" aria-live="polite">Vous pouvez lancer le tirage.</span>
+    </div>
+    <button class="wolf-button wolf-button-primary wolf-draw-button" id="wolf-draw" type="button">Effectuer le tirage du jour 1</button>
+    <p class="wolf-help">Une fois le tirage effectué, le résultat du jour est enregistré et le jour suivant devient accessible.</p>
+  </section>
+
+  <section class="wolf-card" id="wolf-result-card" hidden>
+    <div class="wolf-section-heading">
+      <div>
+        <p class="wolf-eyebrow">Résultat du tirage</p>
+        <h2 id="wolf-result-title">Observations du jour 1</h2>
+      </div>
+    </div>
+    <div class="wolf-results-grid">
+      <div class="wolf-result">
+        <span>Queyras</span>
+        <strong id="wolf-result-queyras">—</strong>
+        <small>loups observés</small>
+      </div>
+      <div class="wolf-result">
+        <span>Écrins</span>
+        <strong id="wolf-result-ecrins">—</strong>
+        <small>loups observés</small>
+      </div>
+    </div>
+  </section>
+
+  <section class="wolf-card">
+    <div class="wolf-section-heading">
+      <div>
+        <p class="wolf-eyebrow">Mémoire de la partie</p>
+        <h2>Historique</h2>
+      </div>
+      <button class="wolf-button wolf-button-secondary" id="wolf-export" type="button">Exporter JSON</button>
+    </div>
+    <div class="wolf-table-wrap">
+      <table class="wolf-history-table">
+        <thead>
+          <tr>
+            <th>Jour</th>
+            <th>Caméras Queyras</th>
+            <th>Loups Queyras</th>
+            <th>Caméras Écrins</th>
+            <th>Loups Écrins</th>
+          </tr>
+        </thead>
+        <tbody id="wolf-history-body">
+          <tr><td colspan="5" class="wolf-empty">Aucun tirage pour le moment.</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="wolf-data-tools">
+      <label class="wolf-button wolf-button-secondary wolf-import-label" for="wolf-import-file">Importer une partie JSON</label>
+      <input id="wolf-import-file" type="file" accept="application/json,.json">
+      <button class="wolf-button wolf-button-danger" id="wolf-reset" type="button">Effacer cette partie</button>
+    </div>
+    <p class="wolf-help">L'historique est enregistré dans le stockage local de ce navigateur. L'export JSON permet de transférer ou d'archiver une partie.</p>
+  </section>
+
+  <footer class="wolf-footer">
+    <span>Simulation pédagogique · 3 jours · 10 caméras par jour</span>
+  </footer>
+</div>
+
+<!-- <link rel="stylesheet" href="{{ '/atelier-loups/css/atelier.css' | relative_url }}">
+<script src="{{ '/atelier-loups/js/random.js' | relative_url }}" defer></script>
+<script src="{{ '/atelier-loups/js/game.js' | relative_url }}" defer></script>
+<script src="{{ '/atelier-loups/js/interface.js' | relative_url }}" defer></script> -->
+
+<link rel="stylesheet" href="{{ '/assets/courses/atelier-loups/css/atelier.css' | relative_url }}">
+<script src="{{ '/assets/courses/atelier-loups/js/random.js' | relative_url }}" defer></script>
+<script src="{{ '/assets/courses/atelier-loups/js/game.js' | relative_url }}" defer></script>
+<script src="{{ '/assets/courses/atelier-loups/js/interface.js' | relative_url }}" defer></script>

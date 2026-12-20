@@ -36,6 +36,7 @@ nav_order: 5
 - Cours : Introduction à l'IA générative et ses enjeux  
 &rarr; [Slides](https://docs.google.com/presentation/d/1UuKVhf4U_J6Zj2u9YB1In_dbkV3wz9ON8H9s38WrVVw/edit?usp=sharing)
 - Atelier : Par groupes, les élèves jouent le rôle d'agents IA. Ils et elles doivent répondre à des demandes de conseils sur le positionnement de pièges-photographiques pour observer des loups dans les Alpes.  
+👉 [Simulateur des tirages](atelier-loups/)  
 &rarr; *support non partagé pour ne pas divulgâcher les étudiant·e·s (je peux bien sûr transmettre le contenu sur demande)*
 - TP : Mesure de l'impact environnemental de l'IA générative  
 &rarr; [Notebook](https://colab.research.google.com/drive/12DY1tKljbFLElO84SCm1qN7MdP0eJ8uI?usp=sharing) *(contenu additionnels sur [Github](https://github.com/RaphBnrd/AI-Impacts-lab_session))*
