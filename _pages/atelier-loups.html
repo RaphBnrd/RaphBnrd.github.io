@@ -61,7 +61,7 @@ permalink: /teaching/atelier-loups/
     <div class="wolf-section-heading">
       <div>
         <p class="wolf-eyebrow">Résultat du tirage</p>
-        <h2 id="wolf-result-title">Observations du jour 1</h2>
+        <h2 id="wolf-result-title" tabindex="-1">Observations du jour 1</h2>
       </div>
     </div>
     <div class="wolf-results-grid">
@@ -115,10 +115,39 @@ permalink: /teaching/atelier-loups/
   </footer>
 </div>
 
-<!-- <link rel="stylesheet" href="{{ '/atelier-loups/css/atelier.css' | relative_url }}">
-<script src="{{ '/atelier-loups/js/random.js' | relative_url }}" defer></script>
-<script src="{{ '/atelier-loups/js/game.js' | relative_url }}" defer></script>
-<script src="{{ '/atelier-loups/js/interface.js' | relative_url }}" defer></script> -->
+<div class="draw-modal" id="draw-modal" hidden>
+  <div class="draw-modal__backdrop"></div>
+
+  <div class="draw-modal__content"
+       role="dialog"
+       aria-modal="true"
+       aria-labelledby="draw-modal-title">
+    <div class="draw-modal__icon">🐺</div>
+
+    <h2 id="draw-modal-title">Prêts à lancer le tirage ?</h2>
+
+    <p>
+      Votre stratégie est-elle bien réfléchie ?
+      Voici la répartition que vous avez choisie :
+    </p>
+    <div class="draw-modal__allocation" id="draw-modal-allocation"></div>
+
+    <p class="draw-modal__reminder">
+      Prenez quelques instants pour vous concerter
+      avant de valider.
+    </p>
+
+    <div class="draw-modal__actions">
+      <button type="button" id="cancel-draw" class="draw-modal__cancel">
+        Revoir mon choix
+      </button>
+
+      <button type="button" id="confirm-draw" class="draw-modal__confirm">
+        Oui, je valide !
+      </button>
+    </div>
+  </div>
+</div>
 
 <link rel="stylesheet" href="{{ '/assets/courses/atelier-loups/css/atelier.css' | relative_url }}">
 <script src="{{ '/assets/courses/atelier-loups/js/random.js' | relative_url }}" defer></script>

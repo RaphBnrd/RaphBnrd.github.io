@@ -62,3 +62,148 @@
   .wolf-step { width: 1.9rem; height: 1.9rem; }
   .wolf-section-heading { align-items: flex-start; }
 }
+
+/* Fenêtre de confirmation du tirage */
+
+.draw-modal[hidden] {
+  display: none;
+}
+
+.draw-modal {
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+.draw-modal__backdrop {
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.62);
+  backdrop-filter: blur(4px);
+}
+
+.draw-modal__content {
+  --modal-border: var(--global-divider-color, #d8dce2);
+  --modal-text: var(--global-text-color, #333);
+  --modal-muted: var(--global-text-color-light, #687078);
+  --modal-bg: var(--global-card-bg-color, var(--global-bg-color, #fff));
+  --modal-accent: var(--global-theme-color, #1d6b55);
+
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  max-width: 440px;
+  padding: 32px;
+  border: 1px solid var(--modal-border);
+  border-radius: 14px;
+  background: var(--modal-bg);
+  color: var(--modal-text);
+  text-align: center;
+  box-shadow: 0 18px 55px rgba(0, 0, 0, 0.25);
+  animation: draw-modal-appear 0.2s ease-out;
+}
+
+.draw-modal__icon {
+  font-size: 2.5rem;
+  margin-bottom: 12px;
+}
+
+.draw-modal__content h2 {
+  margin: 0 0 16px;
+  color: var(--modal-text);
+  font-size: 1.5rem;
+}
+
+.draw-modal__content p {
+  line-height: 1.6;
+  margin: 0 0 14px;
+  color: var(--modal-text);
+}
+
+.draw-modal__allocation {
+  margin: 18px 0;
+  padding: 14px;
+  border: 1px solid var(--modal-border);
+  border-radius: 10px;
+  background: var(--global-bg-color, transparent);
+  color: var(--modal-accent);
+  font-size: 1.05rem;
+  font-weight: 750;
+}
+
+.draw-modal__reminder {
+  font-style: italic;
+  color: var(--modal-muted) !important;
+  font-size: 0.92rem;
+}
+
+.draw-modal__actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 24px;
+}
+
+.draw-modal__actions button {
+  border: 1px solid var(--modal-border);
+  border-radius: 8px;
+  padding: 12px 18px;
+  font: inherit;
+  font-weight: 650;
+  cursor: pointer;
+  transition: transform 0.15s ease, filter 0.15s ease;
+}
+
+.draw-modal__actions button:hover {
+  transform: translateY(-2px);
+  filter: brightness(1.08);
+}
+
+.draw-modal__cancel {
+  background: transparent;
+  color: var(--modal-text);
+}
+
+.draw-modal__actions .draw-modal__confirm {
+  background: var(--modal-accent);
+  border-color: var(--modal-accent);
+  color: white;
+}
+
+@keyframes draw-modal-appear {
+  from {
+    opacity: 0;
+    transform: translateY(10px) scale(0.98);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@media (max-width: 480px) {
+  .draw-modal__content {
+    padding: 24px 18px;
+  }
+
+  .draw-modal__actions {
+    flex-direction: column;
+  }
+
+  .draw-modal__actions button {
+    width: 100%;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .draw-modal__content,
+  .draw-modal__actions button {
+    animation: none;
+    transition: none;
+  }
+}

@@ -7,10 +7,6 @@
   const ecrinsInput = $("wolf-ecrins");
   let game;
 
-  function safeText(value) {
-    return String(value);
-  }
-
   function render() {
     const results = WolfGame.simulate(game.token, game.allocations);
     const played = game.allocations.length;
@@ -109,16 +105,72 @@
     });
   });
 
-  $("wolf-draw").addEventListener("click", () => {
+  const drawModal = $("draw-modal");
+  const wolfApp = $("wolf-app");
+  const drawButton = $("wolf-draw");
+  const confirmDrawButton = $("confirm-draw");
+  const cancelDrawButton = $("cancel-draw");
+  const drawModalBackdrop = drawModal.querySelector(".draw-modal__backdrop");
+
+  function closeDrawModal() {
+    drawModal.hidden = true;
+    wolfApp.inert = false;
+    drawButton.focus();
+  }
+
+  drawButton.addEventListener("click", () => {
     const q = Number(queyrasInput.value);
     const e = Number(ecrinsInput.value);
+
+    $("draw-modal-allocation").textContent =
+      `Queyras : ${q} piège${q > 1 ? "s" : ""} · ` +
+      `Écrins : ${e} piège${e > 1 ? "s" : ""}`;
+
+    drawModal.hidden = false;
+    wolfApp.inert = true;
+    cancelDrawButton.focus();
+  });
+
+  cancelDrawButton.addEventListener("click", closeDrawModal);
+  drawModalBackdrop.addEventListener("click", closeDrawModal);
+
+  drawModal.addEventListener("keydown", event => {
+    if (event.key === "Escape") {
+      closeDrawModal();
+      return;
+    }
+
+    if (event.key !== "Tab") return;
+
+    if (event.shiftKey && document.activeElement === cancelDrawButton) {
+      event.preventDefault();
+      confirmDrawButton.focus();
+    } else if (!event.shiftKey && document.activeElement === confirmDrawButton) {
+      event.preventDefault();
+      cancelDrawButton.focus();
+    } else if (!drawModal.contains(document.activeElement)) {
+      event.preventDefault();
+      cancelDrawButton.focus();
+    }
+  });
+
+  confirmDrawButton.addEventListener("click", () => {
+    drawModal.hidden = true;
+    wolfApp.inert = false;
+
+    const q = Number(queyrasInput.value);
+    const e = Number(ecrinsInput.value);
+
     try {
       const outcome = WolfGame.addDay(game, q, e);
       game = outcome.game;
       render();
       $("wolf-result-card").scrollIntoView({ behavior: "smooth", block: "nearest" });
+      const focusTarget = drawButton.disabled ? $("wolf-result-title") : drawButton;
+      focusTarget.focus();
     } catch (error) {
       $("wolf-validation").textContent = error.message;
+      drawButton.focus();
     }
   });
 
