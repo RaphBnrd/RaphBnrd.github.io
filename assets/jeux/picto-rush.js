@@ -11,6 +11,7 @@
   };
   const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
   let words, langs, rounds, current, run = 0;
+  speechSynthesis.getVoices();
 
   function say(text, lang) {
     return new Promise((done) => {
@@ -28,6 +29,17 @@
   async function draw() {
     const id = ++run;
     const order = shuffle([...words.keys()]);
+
+    $("p-status").textContent = "Préparez-vous…";
+    $("p-num").textContent = "⏳";
+    await sleep(300); // laisse le temps au cancel() de se terminer
+    for (const lang of langs) {
+      if (id !== run) return;
+      await say(lang === "de" ? "Achtung, los geht’s!" : "Attention, c’est parti !", lang);
+    }
+    await sleep(1000);
+    if (id !== run) return;
+
     for (const [step, i] of order.entries()) {
       $("p-num").textContent = i + 1;
       $("p-status").textContent = `Dessinez ! ${step + 1} / ${words.length}`;
