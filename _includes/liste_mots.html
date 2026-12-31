@@ -1,0 +1,8 @@
+<label>Liste de mots
+  <select id="liste" data-base="{{ '/assets/jeux/listes/' | relative_url }}">
+    {% assign choix = "famille:Famille,adultes:Adultes,master:Master,persos:Personnages,non_censuree:Non censurée" | split: "," %}
+    {% for c in choix %}{% assign p = c | split: ":" %}<option value="{{ p[0] }}" {% if p[0] == include.defaut %}selected{% endif %}>{{ p[1] }}</option>{% endfor %}
+    <option value="">Banque intégrée</option>
+  </select>
+</label>
+<script src="{{ '/assets/jeux/listes.js' | relative_url }}"></script>

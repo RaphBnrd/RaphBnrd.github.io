@@ -4,7 +4,7 @@ title: 🗣️ → 📝
 description: A local speech-to-text application using VOSK
 img: assets/img/projects/demo-stt.gif
 # image_source: 
-importance: -2
+importance: -3
 category: fun
 ---
 

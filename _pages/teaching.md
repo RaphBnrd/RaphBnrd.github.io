@@ -65,6 +65,9 @@ nav_order: 5
 **Cours de Semestre 8 de DevOps de Polytech Montpellier (équivalent M1)**
 
 - Cours : 
+  1. [Rappels, estimation, intervalles de confiance](/assets/courses/DO4-stats_data/Cours1-Rappels_des_Probas_VA_Estimation_IC/cours1.html)
+  2. [Tests](/assets/courses/DO4-stats_data/Cours2-Tests/cours2.html) (et l'énoncé du TP aux formats [.qmd](/assets/courses/DO4-stats_data/Cours2-Tests/TP_cours2-enonce.qmd) et [.html](/assets/courses/DO4-stats_data/Cours2-Tests/TP_cours2-enonce.html))
+  
 - TD : 
 
 ---

@@ -1,0 +1,42 @@
+---
+layout: page
+title: Picto Rush
+permalink: /jeux/picto-rush/
+nav: false
+---
+
+[← Tous les jeux]({{ '/projects/jeux/' | relative_url }})
+
+### 🎨 Comment jouer ?
+
+1. **Préparation** : chacun numérote les cases de sa feuille, une par mot.
+2. **Dessin** : le site annonce des numéros et des mots dans le désordre. Faites un croquis rapide de chaque mot dans la bonne case.
+3. **Manches** : crayons posés, le site tire un numéro. La première personne qui donne le mot correspondant remporte la manche.
+
+<link rel="stylesheet" href="{{ '/assets/css/games.css' | relative_url }}">
+
+<div id="picto" class="game">
+  <div id="p-setup">
+    <p>Préparez une feuille avec des cases numérotées.</p>
+    <label for="p-time">Temps par mot : <b id="p-timeval">2.5</b> s</label>
+    <input type="range" id="p-time" min="1" max="6" step="0.5" value="2.5">
+    <label><input type="checkbox" value="fr" checked> Français</label>
+    <label><input type="checkbox" value="de"> Deutsch</label>
+    {% include liste_mots.html defaut="famille" %}
+    <details><summary>Maître du jeu : mes mots</summary>
+      <textarea id="p-own" rows="8" style="width:100%" placeholder="Un mot par ligne (ou mot = Wort). La banque complète jusqu’au nombre de mots choisi."></textarea>
+    </details>
+    <button type="button" id="p-start" class="primary">Commencer à dessiner</button>
+  </div>
+  <label>Nombre de mots <input type="number" id="p-count" min="5" max="60" value="20"></label>
+  <div id="p-game" hidden>
+    <p id="p-status" role="status"></p>
+    <button type="button" id="p-num" title="Répéter"></button>
+    <p id="p-word"></p>
+    <button type="button" id="p-show">Voir le mot</button>
+    <button type="button" id="p-next" class="primary"></button>
+    <button type="button" id="p-quit">Nouvelle partie</button>
+  </div>
+</div>
+
+<script src="{{ '/assets/jeux/picto-rush.js' | relative_url }}"></script>
