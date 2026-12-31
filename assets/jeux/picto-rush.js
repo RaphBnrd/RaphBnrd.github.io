@@ -17,7 +17,9 @@
     return new Promise((done) => {
       const u = new SpeechSynthesisUtterance(text);
       u.lang = lang === "de" ? "de-DE" : "fr-FR";
-      const voice = speechSynthesis.getVoices().find((v) => v.lang.startsWith(lang));
+      // const voice = speechSynthesis.getVoices().find((v) => v.lang.startsWith(lang));
+      const voices = speechSynthesis.getVoices().filter((v) => v.lang.startsWith(lang));
+      const voice = voices.find((v) => v.localService) || voices[0];
       if (voice) u.voice = voice;
       u.rate = 1.1;
       u.onend = u.onerror = done;
@@ -44,10 +46,13 @@
       $("p-num").textContent = i + 1;
       $("p-status").textContent = `Dessinez ! ${step + 1} / ${words.length}`;
       const started = Date.now();
-      for (const lang of langs.filter((l) => words[i][l])) {
-        await say(`${i + 1}. ${words[i][lang]}`, lang);
-        if (id !== run) return;
-      }
+      // for (const lang of langs.filter((l) => words[i][l])) {
+      //   await say(`${i + 1}. ${words[i][lang]}`, lang);
+      //   if (id !== run) return;
+      // }
+      await Promise.all(
+        langs.filter((l) => words[i][l]).map((lang) => say(`${i + 1}. ${words[i][lang]}`, lang))
+      );
       await sleep(Math.max(300, $("p-time").value * 1000 - (Date.now() - started)));
       if (id !== run) return;
     }
