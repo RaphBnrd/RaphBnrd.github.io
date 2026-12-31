@@ -20,7 +20,8 @@
       // const voice = speechSynthesis.getVoices().find((v) => v.lang.startsWith(lang));
       const voices = speechSynthesis.getVoices().filter((v) => v.lang.startsWith(lang));
       const voice = voices.find((v) => v.localService) || voices[0];
-      if (voice) u.voice = voice;
+      // if (voice) u.voice = voice;
+      if (voice && !/Android/i.test(navigator.userAgent)) u.voice = voice;
       u.rate = 1.1;
       u.onend = u.onerror = done;
       setTimeout(done, 5000); // certains navigateurs n'envoient pas "end"
