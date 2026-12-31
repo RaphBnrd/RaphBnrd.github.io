@@ -7,6 +7,8 @@ nav: false
 
 [← Tous les jeux]({{ '/projects/jeux/' | relative_url }})
 
+Jeu original : [Time’s Up](https://shop.asmodee.fr/time-s-up-party-2-bleu-tupa02).
+
 ### ⏳ Comment jouer ?
 
 1. **Manche 1** : faites deviner un maximum de mots à votre équipe en les décrivant librement, sans les prononcer.

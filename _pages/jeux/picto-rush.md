@@ -7,6 +7,8 @@ nav: false
 
 [← Tous les jeux]({{ '/projects/jeux/' | relative_url }})
 
+Idée issue de [ce reel Instagram](https://www.instagram.com/reel/DhEFLdXMFXN/) de [@gouinewin](https://www.instagram.com/gouinewin/) et précisé [ici](https://www.instagram.com/reel/DgvG658pfui/) par [@le_double_jeu](https://www.instagram.com/le_double_jeu/).
+
 ### 🎨 Comment jouer ?
 
 1. **Préparation** : chacun numérote les cases de sa feuille, une par mot.

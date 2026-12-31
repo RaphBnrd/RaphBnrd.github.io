@@ -7,6 +7,8 @@ nav: false
 
 [← Tous les jeux]({{ '/projects/jeux/' | relative_url }})
 
+Idée issue de [ce reel Instagram](https://www.instagram.com/reel/DgfwZgVtdkO/) de [@gouinewin](https://www.instagram.com/gouinewin).
+
 ### 🎙️ Comment jouer ?
 
 1. **Joueur A** : enregistre une phrase secrète (10 secondes max). Attention, B ne doit pas écouter !

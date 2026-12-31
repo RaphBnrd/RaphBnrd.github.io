@@ -7,6 +7,8 @@ nav: false
 
 [← Tous les jeux]({{ '/projects/jeux/' | relative_url }})
 
+Jeu original : [Longueur d'onde - Wavelength](https://www.wavelength.zone/).
+
 ### 📡 Comment jouer ?
 
 1. **Donneur d’indice** : affiche la cible à l’abri des regards, la cache, puis donne un indice qui la situe entre les deux extrêmes de la carte.
