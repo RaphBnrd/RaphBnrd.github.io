@@ -1,0 +1,300 @@
+Froid|Chaud
+Inutile|Indispensable
+Sous-coté|Surcoté
+Navet|Chef-d’œuvre
+Ringard|À la mode
+Effrayant|Adorable
+Pue|Sent bon
+Enfantin|Adulte
+Bon marché|Luxueux
+Ennuyeux|Passionnant
+Oubliable|Inoubliable
+Red flag|Green flag
+Petit plaisir|Grand bonheur
+Sport|Pas un sport
+Art|Pas de l’art
+Facile|Difficile
+Rare|Courant
+Mou|Dur
+Calme|Bruyant
+Sain|Mauvais pour la santé
+Romantique|Pas du tout romantique
+Utile en cas d’apocalypse|Inutile en cas d’apocalypse
+Pire super-pouvoir|Meilleur super-pouvoir
+Légal mais immoral|Illégal mais moral
+Mauvais cadeau|Cadeau parfait
+Métier tranquille|Métier stressant
+Animal nul|Animal stylé
+Mauvaise invention|Invention géniale
+Surestimé à l’école|Utile dans la vie
+Marseille|Paris
+Pain au chocolat|Chocolatine
+Tonton raciste|Nièce woke
+Bebew|Pas bebew
+Squeezie|Samuel Étienne
+Raclette|Salade de quinoa
+Kebab à 3 h|Restaurant étoilé
+Jul|Debussy
+Camping des Flots Bleus|Palace à Courchevel
+Claquettes-chaussettes|Costume trois pièces
+PMU du coin|Bar à cocktails
+Daron sur Facebook|Ado sur TikTok
+Énergie de lundi matin|Énergie de vendredi soir
+Vibe de CPE|Vibe d’animateur de colo
+Prof de maths|Prof d’arts plastiques
+Start-up nation|Retour à la terre
+Boomer|Gen Z
+Beauf|Bobo
+Teubé|Génie
+Cringe|Stylé
+Gênant en soirée|Roi de la soirée
+Message vocal de 8 minutes|« ok. »
+Aya Nakamura|Académie française
+Koh-Lanta|Arte
+Les Anges de la téléréalité|France Culture
+Ch’ti|Niçois
+Breton pur beurre|Corse pur maquis
+Vacances à la Grande-Motte|Trek au Népal
+Fiat Multipla|Aston Martin
+Nokia 3310|Dernier iPhone
+Pâtes au ketchup|Homard
+Ananas sur la pizza|Crime passible de prison
+Mayonnaise|Ketchup
+Beurre doux|Beurre salé
+Rosé pamplemousse|Grand cru
+Personnage principal|Figurant
+Méchant Disney|Gentil Disney
+Chat|Chien
+Sorcier de Poudlard|Moldu de Châteauroux
+Excuse bidon|Excuse en béton
+Premier date raté|Premier date parfait
+À dire à son boss|À ne jamais dire à son boss
+Acceptable à un mariage|Scandale à un mariage
+Acceptable dans le métro|Passible d’un regard noir
+Normal à 3 h du matin|Normal à 15 h
+Se fait seul|Se fait à plusieurs
+Se dit à sa grand-mère|Se dit à ses potes
+Flex|Honte
+On s’en vante|On l’emporte dans la tombe
+Petit mensonge|Trahison
+Pardonnable|Rupture immédiate
+Bonne idée bourré|Bonne idée sobre
+Économie maligne|Radinerie extrême
+Politesse|Hypocrisie
+Courage|Inconscience
+Flemme acceptable|Flemme inquiétante
+Hygiène normale|Maniaquerie
+Passe-temps de retraité|Passe-temps d’étudiant
+Bon prénom de bébé|Bon prénom de chien
+Bon prénom de poney|Bon prénom de notaire
+Bon nom de yaourt|Bon nom de médicament
+Se mange avec les doigts|Se mange avec des couverts
+Meilleur au petit-déj|Meilleur au dîner
+Odeur de vacances|Odeur de rentrée
+Ça, c’est la France|Pas français du tout
+Années 80|Année 2050
+Survit à un zombie|Meurt au générique
+Bon colocataire|Cauchemar en coloc
+Invité idéal|Invité qu’on oublie exprès
+Plat réconfortant|Punition culinaire
+Fromage gentil|Fromage qui agresse
+Légume sympa|Légume détestable
+Meilleur dessert|Dessert décevant
+Goûter d’enfant|Goûter de cadre dynamique
+Boisson d’hiver|Boisson d’été
+Bonbon nul|Bonbon légendaire
+Parfum de glace basique|Parfum de glace suspect
+Film pour pleurer|Film pour rigoler
+Série à binger|Série à abandonner
+Chanson de douche|Chanson de karaoké
+Tube de mariage|Musique d’enterrement
+Super-héros nul|Super-héros badass
+Jeu qui détruit des amitiés|Jeu qui les soude
+Destination de rêve|Destination punition
+Moyen de transport pratique|Moyen de transport absurde
+Vêtement confortable|Instrument de torture
+Coupe de cheveux sage|Coupe de footballeur
+Tatouage de bon goût|Tatouage à regretter
+Meuble Ikea facile|Meuble Ikea qui mène au divorce
+Application utile|Gouffre à temps
+Célébrité sympathique|Célébrité à claques
+Sent l’argent|Sent la galère
+Ambiance bibliothèque|Ambiance fosse de concert
+Animal de compagnie normal|Très mauvaise idée chez soi
+Piqûre d’insecte|Morsure de requin
+Petite peur|Traumatisme
+Réveil facile|Réveil impossible
+Bonne surprise|Mauvaise surprise
+Truc de riche|Truc de pauvre
+Ça fait jeune|Ça fait vieux
+Sexy|Tue-l’amour
+Mignon|Dégoûtant
+Talent impressionnant|Talent inutile
+Question facile|Question existentielle
+Problème de riche|Vrai problème
+Arnaque|Bon plan
+Complot crédible|Complot lunaire
+Superstition logique|Superstition débile
+Objet qu’on perd toujours|Objet qu’on ne perd jamais
+Corvée supportable|Corvée insupportable
+Bruit agréable|Bruit qui rend fou
+Texto rassurant|Texto terrifiant
+Emoji normal|Emoji de psychopathe
+Photo de profil normale|Photo de profil inquiétante
+Pseudo MSN|Signature de mail pro
+Discours de mairie|Freestyle de rap
+Mythe|Réalité
+Scientifique|Pure magie
+Héros|Méchant
+Intelligent|Stupide
+Lyon|Saint-Étienne
+Baguette tradition|Pain de mie
+Croissant au beurre|Biscotte
+TGV|TER en retard
+Vin chaud|Pastis
+Tartiflette|Poké bowl
+Choucroute|Sushi
+Boulangerie de quartier|Distributeur à pizzas
+Apéro qui finit à 19 h|Apéro qui finit à 4 h
+Fête du village|Festival branché
+Pétanque|Padel
+Belote|Échecs
+Johnny|Mylène Farmer
+Céline Dion|Chanteur de métro
+Astérix|Manga obscur
+Kaamelott|Game of Thrones
+Fort Boyard|Pékin Express
+Questions pour un champion|TPMP
+Burger Quiz|Des chiffres et des lettres
+Télé-achat|Documentaire animalier
+LinkedIn|Tinder
+Mail pro passif-agressif|Câlin collectif
+Team building|Vraie torture
+Réunion utile|Réunion qui aurait dû être un mail
+Stagiaire|PDG
+Télétravail en pyjama|Open space en costume
+CV honnête|Pure fiction
+Grève légitime|Excuse pour un week-end
+Partiel|Sieste
+Cantine|Gastronomie
+Coloc propre|Scène de crime
+Studio étudiant|Château
+Permis de conduire|Permis de tuer
+Créneau parfait|Pare-chocs sacrifié
+Passager modèle|Copilote insupportable
+Playlist de road trip|Playlist à sauter de la voiture
+Aire d’autoroute|Paradis terrestre
+Valise bien faite|Valise de dernière minute
+Touriste discret|Touriste en bob et banane
+Carte postale|Story Instagram
+Bronzage doré|Homard cuit
+Baignade agréable|Hypothermie
+Camping sauvage|Club all inclusive
+Ski|Raclette sans ski
+Randonnée tranquille|Koh-Lanta involontaire
+Plante increvable|Plante morte en trois jours
+Poisson rouge|Chien de berger
+Pigeon|Licorne
+Mouette voleuse|Panda paresseux
+Araignée acceptable|Il faut brûler la maison
+Dinosaure mignon|Dinosaure cauchemar
+Animal qu’on pourrait battre|Animal qui nous détruit
+Totem de guerrier|Totem de victime
+Arme en cas de zombies|Objet parfaitement inutile
+Cachette géniale|Cachette nulle
+Dernier mot classe|Dernier mot ridicule
+Prénom de méchant|Prénom de gentil
+Nom de boîte de nuit|Nom de maison de retraite
+Nom de salon de coiffure|Nom de cabinet d’avocats
+Surnom mignon|Surnom humiliant
+Mot élégant|Mot moche
+Accent charmant|Accent incompréhensible
+Verlan de 1995|Argot de 2026
+Phrase de daron|Phrase d’ado
+Blague de Carambar|Humour noir
+Compliment|Insulte déguisée
+Drague subtile|Drague de camion
+Ghosting|Demande en mariage
+Situationship|Noces d’or
+Ex à oublier|Ex à reconquérir
+Belle-mère rêvée|Belle-mère redoutée
+Cadeau de Saint-Valentin|Motif de divorce
+Surnom de couple|Raison de rompre
+Ami fiable|Ami qui annule toujours
+Pote de soirée|Pote de déménagement
+Voisin idéal|Voisin qui perce le dimanche
+Cousin sympa|Cousin crypto
+Tata gâteau|Tata horoscope
+Grand-père bricoleur|Grand-père influenceur
+Enfant sage|Gremlin
+Main verte|Main de démolition
+Cuisinier étoilé|Danger public aux fourneaux
+Danse élégante|Danse de tonton au mariage
+Karaoké réussi|Agression sonore
+Instrument classe|Flûte à bec
+Sport de bourgeois|Sport de bistrot
+Mascotte olympique|Cauchemar d’enfant
+Logo réussi|Logo fait sur Paint
+Architecture sublime|Verrue urbaine
+Ville où vivre|Ville à traverser vite
+Pays de la bouffe|Pays de la pluie
+Planète accueillante|Planète hostile
+Époque où vivre|Époque à fuir
+Personnage historique sympa|Personnage historique flippant
+Dieu grec stylé|Dieu grec gênant
+Sortilège utile|Sortilège ridicule
+Pokémon légendaire|Pokémon poubelle
+Maison Gryffondor|Maison Serpentard
+Jedi|Sith
+Marvel|Film d’auteur en noir et blanc
+Fin heureuse|Fin traumatisante
+Spoiler pardonnable|Spoiler impardonnable
+Jeu pour enfants|Jeu pour sadiques
+Monopoly sympa|Guerre familiale
+Tricherie tolérée|Bannissement à vie
+Mauvaise foi légère|Mauvaise foi olympique
+Ego normal|Melon géant
+Humble|Se prend pour Napoléon
+Zen|Cocotte-minute
+Optimiste|Prophète de malheur
+Radin|Panier percé
+Ponctuel|Toujours « en route »
+Rangé|Chaise à linge
+Écolo exemplaire|Jet privé
+Geek|Touche de l’herbe
+Lève-tôt|Vampire
+Casanier|Jamais chez soi
+Manger bio|Manger des coquillettes
+Détox|Raclette en août
+Goûter les pieds|Goûter les oreilles
+Lécher une barre de métro|Lécher une poignée de porte
+Se battre contre une oie|Se battre contre dix poules
+Vivre sans fromage|Vivre sans internet
+Toujours trop chaud|Toujours trop froid
+Lire dans les pensées|Surtout pas savoir
+Odeur de boulangerie|Odeur de vestiaire
+Son de la pluie|Craie sur un tableau
+Satisfaisant|Horripilant
+Secret bien gardé|Tout le quartier est au courant
+Rumeur plausible|Intox énorme
+Achat réfléchi|Achat de 3 h du matin
+Vide-grenier|Musée du Louvre
+Héritage rêvé|Cadeau empoisonné
+Loto|Livret A
+Investissement sûr|NFT de singe
+Invention du siècle|Gadget de télé-achat
+Futur souhaitable|Épisode de Black Mirror
+Robot serviable|Robot qui prépare sa révolte
+Choix de vie assumé|Crise de la quarantaine
+Sagesse|Phrase de sachet de thé
+Philosophie profonde|Discussion de fin de soirée
+Dimanche parfait|Dimanche déprimant
+Sieste réparatrice|Réveil en 2047
+Neige magique|Bouillasse grise
+Fête d’anniversaire de rêve|Goûter au McDo annulé
+Fleuriste|Croque-mort
+Superstar|Parfait inconnu
+Plot twist génial|Ficelle grosse comme un câble
+Parfum chic|Déo de vestiaire
+Courses au marché|Courses au drive
+Souvenir d’enfance doux|Souvenir refoulé

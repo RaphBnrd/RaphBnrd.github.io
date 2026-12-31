@@ -1,5 +1,5 @@
 (() => {
-  const CARDS = "Froid|Chaud,Inutile|Indispensable,Sous-coté|Surcoté,Mauvais film|Chef-d’œuvre,Ringard|À la mode,Facile à cuisiner|Impossible à cuisiner,Personne ne le fait|Tout le monde le fait,Effrayant|Adorable,Mauvaise odeur|Bonne odeur,Enfantin|Adulte,Bon marché|Luxueux,Légal mais immoral|Illégal mais moral,Pire super-pouvoir|Meilleur super-pouvoir,Sport|Pas un sport,Ennuyeux|Passionnant,Red flag|Green flag,Petit plaisir|Grand bonheur,Oubliable|Inoubliable".split(",");
+  let CARDS = "Froid|Chaud,Inutile|Indispensable,Sous-coté|Surcoté,Mauvais film|Chef-d’œuvre,Ringard|À la mode,Facile à cuisiner|Impossible à cuisiner,Personne ne le fait|Tout le monde le fait,Effrayant|Adorable,Mauvaise odeur|Bonne odeur,Enfantin|Adulte,Bon marché|Luxueux,Légal mais immoral|Illégal mais moral,Pire super-pouvoir|Meilleur super-pouvoir,Sport|Pas un sport,Ennuyeux|Passionnant,Red flag|Green flag,Petit plaisir|Grand bonheur,Oubliable|Inoubliable".split(",");
   const $ = (id) => document.getElementById(id);
   let target, shown, done, total = 0, rounds = 0, deck = [];
   const dial = $("w-dial");
@@ -66,7 +66,15 @@
     paint();
   };
   $("w-next").onclick = next;
-  next();
+  // next();
+  fetch($("w-dial").dataset.cartes)
+    .then((r) => (r.ok ? r.text() : ""))
+    .then((text) => {
+      const lines = text.split(/\r?\n/).map((l) => l.trim()).filter((l) => l.includes("|"));
+      if (lines.length) CARDS = lines;
+    })
+    .catch(() => {})
+    .finally(() => next());
   $("w-own").onclick = () => {
     const left = $("w-left").value.trim(), right = $("w-right").value.trim();
     if (left && right) next(`${left} ↔ ${right}`);

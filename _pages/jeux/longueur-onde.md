@@ -25,7 +25,7 @@ nav: false
 <div class="game">
   <p>Le donneur d’indice regarde la cible, la cache, puis dit un indice. Les autres placent l’aiguille.</p>
   <h2 id="w-card"></h2>
-  <svg id="w-dial" viewBox="0 0 300 170" role="slider" tabindex="0" aria-label="Aiguille" aria-valuemin="0" aria-valuemax="100"></svg>
+  <svg id="w-dial" data-cartes="{{ '/assets/jeux/listes/liste_gradients.txt' | relative_url }}" viewBox="0 0 300 170" role="slider" tabindex="0" aria-label="Aiguille" aria-valuemin="0" aria-valuemax="100"></svg>
   <p id="w-msg" role="status"></p>
   <button type="button" id="w-peek">Voir / cacher la cible</button>
   <button type="button" id="w-ok" class="primary">Valider</button>
