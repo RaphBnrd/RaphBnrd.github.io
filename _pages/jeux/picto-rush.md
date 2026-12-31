@@ -28,6 +28,14 @@ Idée issue de [ce reel Instagram](https://www.instagram.com/reel/DhEFLdXMFXN/) 
     <details><summary>Maître du jeu : mes mots</summary>
       <textarea id="p-own" rows="8" style="width:100%" placeholder="Un mot par ligne (ou mot = Wort). La banque complète jusqu’au nombre de mots choisi."></textarea>
     </details>
+    <label><input type="checkbox" id="p-audio" checked> Audio</label>
+    <label><input type="checkbox" id="p-text"> Afficher les mots pendant le dessin</label>
+    <label>Ordre des langues
+      <select id="p-order">
+        <option value="alterne">Fr, De, Fr, De…</option>
+        <option value="blocs">Tout en Fr, puis tout en De</option>
+      </select>
+    </label>
     <button type="button" id="p-start" class="primary">Commencer à dessiner</button>
   </div>
   <label>Nombre de mots <input type="number" id="p-count" min="5" max="60" value="20"></label>

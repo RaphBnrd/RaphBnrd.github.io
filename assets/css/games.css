@@ -17,7 +17,8 @@
 #rev .redo[hidden] { display: block; visibility: hidden; }
 #rev-msg { grid-column: 1 / -1; min-height: 1.5rem; }
 #p-num { font-size: 6rem; aspect-ratio: 2 / 1; }
-#p-word { font-size: 1.6rem; min-height: 5rem; margin-top: 1rem; white-space: pre-line; }
+/* #p-word { font-size: 1.6rem; min-height: 5rem; margin-top: 1rem; white-space: pre-line; } */
+#p-word { font-size: 2.6rem; font-weight: 700; line-height: 1.3; min-height: 7rem; margin-top: 1rem; white-space: pre-line; overflow-wrap: anywhere; }
 #w-dial { width: 100%; touch-action: none; cursor: pointer; }
 
 .game select, .game textarea, .game input:not([type=checkbox]):not([type=range]) {

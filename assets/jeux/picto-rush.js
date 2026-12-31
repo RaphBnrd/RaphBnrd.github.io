@@ -14,6 +14,7 @@
   speechSynthesis.getVoices();
 
   function say(text, lang) {
+    if (!$("p-audio").checked) return Promise.resolve();
     return new Promise((done) => {
       const u = new SpeechSynthesisUtterance(text);
       u.lang = lang === "de" ? "de-DE" : "fr-FR";
@@ -31,32 +32,37 @@
 
   async function draw() {
     const id = ++run;
-    const order = shuffle([...words.keys()]);
-
     $("p-status").textContent = "Préparez-vous…";
     $("p-num").textContent = "⏳";
-    await sleep(300); // laisse le temps au cancel() de se terminer
+    $("p-word").textContent = "";
+    await sleep(300);
     for (const lang of langs) {
       if (id !== run) return;
       await say(lang === "de" ? "Achtung, los geht’s!" : "Attention, c’est parti !", lang);
     }
     await sleep(1000);
-    if (id !== run) return;
 
-    for (const [step, i] of order.entries()) {
-      $("p-num").textContent = i + 1;
-      $("p-status").textContent = `Dessinez ! ${step + 1} / ${words.length}`;
-      const started = Date.now();
-      // for (const lang of langs.filter((l) => words[i][l])) {
-      //   await say(`${i + 1}. ${words[i][lang]}`, lang);
-      //   if (id !== run) return;
-      // }
-      await Promise.all(
-        langs.filter((l) => words[i][l]).map((lang) => say(`${i + 1}. ${words[i][lang]}`, lang))
-      );
-      await sleep(Math.max(300, $("p-time").value * 1000 - (Date.now() - started)));
-      if (id !== run) return;
+    // un passage par langue en mode blocs, sinon un seul avec toutes les langues
+    const passes = $("p-order").value === "blocs" ? langs.map((l) => [l]) : [langs];
+    const order = shuffle([...words.keys()]);
+    for (const pass of passes) {
+      for (const [step, i] of order.entries()) {
+        if (id !== run) return;
+        const available = pass.filter((l) => words[i][l]);
+        const spoken = available.length ? available : ["fr"]; // traduction manquante
+        $("p-num").textContent = i + 1;
+        $("p-status").textContent = `Dessinez ! ${step + 1} / ${words.length}`;
+        $("p-word").textContent = $("p-text").checked ? spoken.map((l) => words[i][l]).join("\n") : "";
+        const started = Date.now();
+        for (const lang of spoken) {
+          await say(`${i + 1}. ${words[i][lang]}`, lang);
+          if (id !== run) return;
+        }
+        await sleep(Math.max(300, $("p-time").value * 1000 - (Date.now() - started)));
+      }
     }
+    if (id !== run) return;
+    $("p-word").textContent = "";
     $("p-status").textContent = "Stop, posez les crayons !";
     $("p-num").textContent = "✋";
     $("p-next").textContent = "Lancer les manches";
@@ -96,7 +102,8 @@
   }
 
   $("p-start").onclick = async () => {
-    langs = [...document.querySelectorAll("#picto input:checked")].map((c) => c.value);
+    // langs = [...document.querySelectorAll("#picto input:checked")].map((c) => c.value);
+    langs = [...document.querySelectorAll('#picto input[value="fr"]:checked, #picto input[value="de"]:checked')].map((c) => c.value);
     if (!langs.length) return alert("Choisissez au moins une langue.");
     speechSynthesis.speak(new SpeechSynthesisUtterance("")); // débloque la voix sur mobile
     const liste = await chargerListe();
