@@ -67,6 +67,11 @@ ninja.data = [{
           section: "Projects",handler: () => {
               window.location.href = "/projects/infography_IPBES/";
             },},{id: "projects-",
+          title: '🎲 🎭 🧩',
+          description: "Party games - interface for some in-person party games (French)",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/jeux/";
+            },},{id: "projects-",
           title: '🌿 🌍 📉',
           description: "PhD project - Estimating spatio-temporal trends of plant species using Opportunistic Citizen science data",
           section: "Projects",handler: () => {
